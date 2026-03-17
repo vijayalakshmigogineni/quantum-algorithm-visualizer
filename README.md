@@ -36,7 +36,7 @@ An interactive web-based application to explore fundamental quantum computing co
 
 ---
 
-## ▶ How to Run
+## How to Run
 
 ```bash
 pip install -r requirements.txt
